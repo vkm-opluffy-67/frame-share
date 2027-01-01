@@ -450,6 +450,6 @@ $('selbar').onclick=async e=>{const id=e.target.id,l=[...selMap.values()];if(!id
   for(const a of l){try{(await(a.src==='al'?acrawl(a.id):crawl(a.id))).forEach(x=>all.set(x.src+':'+x.id,x))}catch(x){err=x.message}}err=err||crawl.err||'';
   applyParts([...all.values()],err?`⚠ Couldn’t fetch every season (${esc(err)}). Added what was found (${all.size}). Add the rest manually below.`:undefined);clearSel()}};
 {const h=decodeURIComponent(location.hash.slice(1)).replace('-',' ');if(CAT[h])activeType=h;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.type===activeType))}
-if(RO){document.body.classList.add('ro');document.querySelector('.brand h1').textContent=RO.title}
+if(RO){document.body.classList.add('ro')}
 render();nudge();
 </script></body></html>
